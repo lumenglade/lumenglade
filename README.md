@@ -1,6 +1,6 @@
-# Lumenglade (working title)
+# Lumenglade
 
-A hand-painted farming game for adults (18+). Players grow magical seasonal plants, forge and open NFT seeds, and trade the rare plants with each other for USDC. There is no game token, and Arbitrum One is our first chain. A playable Autumn demo is done; it has no blockchain and no real money.
+A painted-style farming game for adults (18+). Players grow magical seasonal plants, forge and open NFT seeds, and trade the rare plants with each other for USDC. There is no game token, and Arbitrum One is our first chain. A playable Autumn demo is done; it has no blockchain and no real money.
 
 **A private link to the demo is sent to reviewers on request:** contact@lumenglade.com.
 
